@@ -28,7 +28,7 @@ export function HowItWorks({ locale = 'en', onTrialClick }: { locale?: 'en' | 'd
     ],
     quote: {
       text: "Within the first week, I found out we were losing €620/month on airport runs alone because of untracked overtime. That's money I never would have found in Excel.",
-      author: "Mietwagenunternehmen owner, Frankfurt (14 vehicles, 22 drivers)"
+      author: "Private Hire Operator, London (14 vehicles, 22 drivers)"
     },
     ctaPrefix: "Start your free trial — no contract required",
     ctaLabel: "Start Free Trial"

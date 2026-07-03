@@ -6,11 +6,11 @@ import Link from 'next/link';
 export function Testimonials({ locale = 'en' }: { locale?: 'en' | 'de' }) {
   const content = locale === 'en' ? {
     eyebrow: "Trusted by 500+ Private Hire Operators",
-    headline: "What Mietwagenunternehmen owners say after the first month",
+    headline: "What private hire operators say after the first month",
     testimonials: [
       {
-        company: "MK25 Mietwagen",
-        role: "Geschäftsführer",
+        company: "MK25 Private Hire",
+        role: "Managing Director",
         quote: "We were managing 18 vehicles on WhatsApp and three Excel sheets. The first week with Fahrly, we found €150/day in avoidable coordination costs. That's now back in our margin.",
         metrics: ["150€ saved per day", "3 hours saved in daily dispatch"],
         modules: ["Dispatch Software"]
@@ -18,7 +18,7 @@ export function Testimonials({ locale = 'en' }: { locale?: 'en' | 'de' }) {
       {
         company: "AC Private Hire",
         name: "Alper Coskun",
-        role: "Geschäftsführer",
+        role: "Managing Director",
         quote: "Payroll used to take two hours every week. Every calculation was manual, every error was an argument with a driver. Now it's automated. Drivers trust the numbers. I trust the numbers.",
         metrics: ["2 hours saved per week on payroll", "€2,000+ saved annually"],
         modules: ["Driver Management", "Human Resource"]
@@ -38,7 +38,7 @@ export function Testimonials({ locale = 'en' }: { locale?: 'en' | 'de' }) {
     },
     logoStrip: {
       heading: "Private hire operators who trust Fahrly",
-      companies: ["AC Transfer GmbH", "MK28 Mietwagen", "YourCar Fleet", "RheinTransfers GmbH", "9PM GmbH"]
+      companies: ["AC Transfer GmbH", "MK28 Private Hire", "YourCar Fleet", "RheinTransfers GmbH", "9PM GmbH"]
     }
   } : {
     eyebrow: "Vertraut von 500+ Mietwagenunternehmen",

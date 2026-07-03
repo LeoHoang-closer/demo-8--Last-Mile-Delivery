@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export function FinalCTA({ locale = 'en', onTrialClick }: { locale?: 'en' | 'de', onTrialClick?: () => void }) {
   const content = locale === 'en' ? {
-    headline: "Stop managing your Mietwagenunternehmen. Start understanding it.",
+    headline: "Stop managing your Private Hire Company. Start understanding it.",
     subheadline: "Join 500+ private hire operators who now see their overtime costs, run profitability, and driver performance in real time — without WhatsApp or spreadsheets.",
     primaryCta: "Start Free Trial — Free for 14 days",
     secondaryCta: "Book a Demo",
