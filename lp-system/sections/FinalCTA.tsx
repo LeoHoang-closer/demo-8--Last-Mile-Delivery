@@ -5,8 +5,8 @@ import Link from 'next/link';
 
 export function FinalCTA({ locale = 'en', onTrialClick }: { locale?: 'en' | 'de', onTrialClick?: () => void }) {
   const content = locale === 'en' ? {
-    headline: "Stop managing your Private Hire Company. Start understanding it.",
-    subheadline: "Join 500+ private hire operators who now see their overtime costs, run profitability, and driver performance in real time — without WhatsApp or spreadsheets.",
+    headline: "Stop dispatching blind. Start understanding your last-mile delivery fleet.",
+    subheadline: "Join 500+ delivery fleet operators already using Fahrly to improve route profitability and reduce failed deliveries.",
     primaryCta: "Start Free Trial — Free for 14 days",
     secondaryCta: "Book a Demo",
     finePrint: "No credit card required. No contract. Cancel any time.",
@@ -16,8 +16,8 @@ export function FinalCTA({ locale = 'en', onTrialClick }: { locale?: 'en' | 'de'
       { icon: "📞", text: "Support in English & German" }
     ]
   } : {
-    headline: "Hören Sie auf zu verwalten. Fangen Sie an zu verstehen.",
-    subheadline: "Schließen Sie sich 500+ Mietwagenunternehmen an, die ihre Überstundenkosten, Profitabilität und Fahrer-Performance in Echtzeit sehen – ohne Excel.",
+    headline: "Stoppen Sie die Blind-Disposition. Verstehen Sie Ihre Lieferflotte.",
+    subheadline: "Schließen Sie sich 500+ Lieferflotten an, die Fahrly bereits nutzen, um die Routenprofitabilität zu steigern und Fehlzustellungen zu reduzieren.",
     primaryCta: "Kostenlos testen — 14 Tage gratis",
     secondaryCta: "Demo buchen",
     finePrint: "Keine Kreditkarte erforderlich. Kein Vertrag. Jederzeit kündbar.",

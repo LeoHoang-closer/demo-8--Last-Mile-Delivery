@@ -1,3 +1,10 @@
+export type SectionSeoCopy = {
+  title: string;
+  description: string;
+  keywords: string;
+  ogLocale: string;
+};
+
 export type SectionHeroCopy = {
   eyebrow?: string;
   title?: string;
@@ -168,5 +175,6 @@ export type PageCopyConfig = {
   faq?: SectionFAQCopy;
   finalCta?: SectionFinalCtaCopy;
   mockDashboard?: MockDashboardCopy;
+  seo?: SectionSeoCopy;
 };
 

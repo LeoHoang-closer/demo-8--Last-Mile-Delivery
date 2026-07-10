@@ -10,36 +10,36 @@ export function FAQ({ locale = 'en' }: { locale?: 'en' | 'de' }) {
     headline: "Everything you need to know before you start",
     items: [
       {
-        q: "Does Fahrly work with my existing booking system?",
-        a: "Fahrly connects with most private hire booking platforms and can import driver and vehicle data via CSV or API. You don't need to replace your booking tool — Fahrly sits alongside it and fills the visibility gaps."
+        q: "Does Fahrly work with my existing delivery management system?",
+        a: "Fahrly connects with most last-mile delivery platforms and can import courier and vehicle data via CSV or API. You don't need to replace your existing tools — Fahrly sits alongside them and fills the visibility gaps in route profitability."
       },
       {
-        q: "How long does setup take?",
-        a: "Most Private Hire Companies are up and running within 10–15 minutes. You connect your data sources, enter your cost parameters (driver rates, fuel, vehicle lease), and Fahrly begins calculating profitability immediately."
+        q: "How long does setup take for a courier fleet?",
+        a: "Most delivery fleets are up and running within 10–15 minutes. You connect your data sources, enter your cost parameters (courier rates, fuel, vehicle lease), and Fahrly begins calculating route profitability immediately."
       },
       {
-        q: "Do I need to replace my current dispatch tools?",
-        a: "No. Fahrly works alongside your existing dispatch and booking tools. It pulls in your run data and driver records to give you profitability and performance visibility — without disrupting how you currently take bookings."
+        q: "Do I need to replace my current last-mile dispatch tools?",
+        a: "No. Fahrly works alongside your existing last-mile delivery dispatch tools. It pulls in your route data and courier records to give you profitability and performance visibility — without disrupting your current operations."
       },
       {
-        q: "Can Fahrly handle multiple vehicle types?",
-        a: "Yes. Fahrly tracks profitability and utilization per vehicle regardless of type — saloons, estates, MPVs, or minibuses. You can compare cost-per-kilometre and earnings across your entire fleet."
+        q: "Can Fahrly handle multiple delivery vehicle types?",
+        a: "Yes. Fahrly tracks profitability and utilization per vehicle regardless of type — vans, cargo bikes, or trucks. You can compare cost-per-drop and earnings across your entire delivery fleet."
       },
       {
-        q: "Is there a free trial?",
-        a: "Yes. Every plan starts with a 14-day free trial. No credit card required. You can explore all Core and Operations features before committing to a paid plan."
+        q: "Is there a free trial for delivery operators?",
+        a: "Yes. Every plan starts with a 14-day free trial. No credit card required. You can explore all features relevant to your delivery fleet before committing to a paid plan."
       },
       {
         q: "Are there long-term contracts?",
-        a: "No. Fahrly is billed month-to-month on the Core and Operations plans. You can cancel or change your plan at any time. The Enterprise plan is custom and discussed on a call."
+        a: "No. Fahrly is billed month-to-month. You can cancel or change your plan at any time to match your seasonal delivery volume. The Enterprise plan is custom and discussed on a call."
       },
       {
-        q: "How is profitability calculated for private hire?",
-        a: "Fahrly takes your gross booking revenue and subtracts driver labour costs including overtime, fuel consumption, and vehicle depreciation or lease costs. What remains is your true profit per run and per driver — not just turnover."
+        q: "How is profitability calculated for last-mile delivery?",
+        a: "Fahrly takes your gross delivery revenue and subtracts courier labor costs including overtime, fuel consumption, and vehicle costs. What remains is your true profit per route and per drop — not just volume."
       },
       {
-        q: "Is my data secure?",
-        a: "Yes. Fahrly is GDPR compliant and all data is encrypted in transit and at rest. Driver personal data is handled in accordance with German data protection law (BDSG) and EU GDPR."
+        q: "Is my delivery and driver data secure?",
+        a: "Yes. Fahrly is GDPR compliant and all data is encrypted. Courier personal data is handled in accordance with European data protection laws (GDPR) to ensure total compliance for your delivery fleet."
       }
     ]
   } : {
@@ -47,36 +47,36 @@ export function FAQ({ locale = 'en' }: { locale?: 'en' | 'de' }) {
     headline: "Alles, was Sie vor dem Start wissen müssen",
     items: [
       {
-        q: "Funktioniert Fahrly mit meiner Buchungssoftware?",
-        a: "Ja. Fahrly verbindet sich per API mit gängigen Mietwagen-Buchungssystemen, um Fahrtdaten, Umsätze und Fahrer-Performance zu importieren. Ein manueller Export ist nicht nötig."
+        q: "Funktioniert Fahrly mit meinem Delivery Management System?",
+        a: "Ja. Fahrly verbindet sich mit gängigen Last-Mile-Systemen, um Routendaten, Umsätze und Kurier-Performance zu importieren. Ein manueller Export ist nicht nötig."
       },
       {
-        q: "Wie lange dauert die Einrichtung?",
-        a: "Die meisten Betreiber sind in 10–15 Minuten startklar. Datenquellen verknüpfen, Kostenparameter eingeben, und Fahrly berechnet sofort die Profitabilität."
+        q: "Wie lange dauert die Einrichtung für eine Lieferflotte?",
+        a: "Die meisten Betreiber sind in 10–15 Minuten startklar. Datenquellen verknüpfen, Kostenparameter wie Kurierlöhne und Kraftstoff eingeben, und Fahrly berechnet sofort die Profitabilität."
       },
       {
         q: "Muss ich meine aktuelle Dispositionssoftware ersetzen?",
-        a: "Nein. Fahrly arbeitet ergänzend. Es bündelt Daten aus Ihrer Buchungssoftware, Ihrer Lohnabrechnung und anderen Quellen in einer Ansicht. Sie behalten, was funktioniert."
+        a: "Nein. Fahrly arbeitet ergänzend zu Ihren Last-Mile-Tools. Es bündelt Daten aus Ihrem System und Ihrer Lohnabrechnung in einer Ansicht. Sie behalten, was funktioniert."
       },
       {
-        q: "Was ist mit mehreren Standorten?",
-        a: "Multi-Standort-Unterstützung ist im Enterprise-Plan enthalten. Sie können die Performance nach Standort vergleichen und alle Depots in einem Dashboard verwalten."
+        q: "Werden verschiedene Fahrzeugtypen unterstützt?",
+        a: "Ja. Fahrly trackt die Profitabilität für Transporter, Lastenräder oder LKWs gleichermaßen. Sie können die Kosten pro Stopp und die Auslastung über die gesamte Lieferflotte vergleichen."
       },
       {
         q: "Gibt es einen kostenlosen Testzeitraum?",
-        a: "Ja. Jedes Paket startet mit einem 14-tägigen Testzeitraum. Keine Kreditkarte erforderlich. Testen Sie Core und Operations ohne Risiko."
+        a: "Ja. Jedes Paket startet mit einem 14-tägigen Testzeitraum. Keine Kreditkarte erforderlich. Testen Sie Core und Operations ohne Risiko für Ihre Lieferflotte."
       },
       {
         q: "Gibt es langfristige Verträge?",
-        a: "Nein. Fahrly wird monatlich abgerechnet. Sie können jederzeit kündigen oder Ihr Paket anpassen. Der Enterprise-Plan ist individuell gestaltbar."
+        a: "Nein. Fahrly wird monatlich abgerechnet. Sie können jederzeit kündigen oder Ihr Paket anpassen – ideal für saisonale Schwankungen im Liefervolumen."
       },
       {
-        q: "Wie wird die Profitabilität berechnet?",
-        a: "Fahrly zieht vom Bruttoumsatz die Fahrerkosten (inkl. Überstunden), Kraftstoff, Fahrzeugleasing und Wartung ab. Übrig bleibt Ihr echter Gewinn pro Fahrt."
+        q: "Wie wird die Profitabilität im Last-Mile-Bereich berechnet?",
+        a: "Fahrly zieht vom Bruttoumsatz die Kurierkosten (inkl. Überstunden), Kraftstoff und Fahrzeugleasing ab. Übrig bleibt Ihr echter Gewinn pro Route und pro Stopp."
       },
       {
-        q: "Ist meine Datensicherheit gewährleistet?",
-        a: "Ja. Fahrly ist DSGVO-konform. Alle Daten sind verschlüsselt. Fahrerdaten werden gemäß BDSG und EU-DSGVO sicher verarbeitet."
+        q: "Ist die Datensicherheit gewährleistet?",
+        a: "Ja. Fahrly ist DSGVO-konform. Alle Daten sind verschlüsselt. Kurierdaten werden gemäß BDSG und EU-DSGVO sicher für Ihr Logistikunternehmen verarbeitet."
       }
     ]
   };

@@ -37,47 +37,47 @@ function FeatureRow({ title, body, isReversed, bgClass, mockup }: FeatureRowProp
 
 export function Features({ locale = 'en' }: { locale?: 'en' | 'de' }) {
   const content = locale === 'en' ? {
-    eyebrow: "Private Hire Software Built for Private Hire Operators",
-    headline: "See what's costing you money. Fix it before it compounds.",
-    subheadline: "Fahrly gives Private Hire Company owners and dispatchers a single view of every run, driver, and vehicle — updated in real time. The Minicab Fleet Management tool built for private hire.",
+    eyebrow: "Last Mile Delivery Software Built for Delivery Fleet Operators",
+    headline: "See what's costing you margin. Fix it before it compounds.",
+    subheadline: "Fahrly gives delivery fleet owners and dispatchers a single view of every route, courier, and vehicle — updated in real time. The Last Mile Fleet Software built for high-volume delivery.",
     features: [
       {
-        title: "Run Profitability — by driver, by booking",
-        body: "Stop guessing which runs make money. Fahrly is the Private Hire Dispatch Software that calculates profit per booking after factoring in driver hours, overtime, fuel, and vehicle costs. See your most and least profitable runs at a glance.",
+        title: "Route Profitability",
+        body: "See margin per driver, per delivery zone, and per route in real time. Know which runs make money and which ones don't before you dispatch.",
       },
       {
-        title: "Overtime Forecasting — before the run ends",
-        body: "Know which drivers will exceed their contracted hours before they do. Fahrly's Private Hire Dispatch Software alerts your dispatcher mid-run so they can reassign bookings, send support, or rebalance tomorrow's schedule.",
+        title: "Delivery Route Management Software",
+        body: "Live stop tracking, automated route sequencing, and real-time driver location. Replace your dispatcher's WhatsApp thread with one screen.",
       },
       {
-        title: "Driver Performance — retention starts with data",
-        body: "Track earnings per booking, on-time rate, and overtime frequency per driver. Fahrly's Driver Management Software for Private Hire Companies helps you identify top performers before they leave — and at-risk drivers before they hand in their notice.",
+        title: "Driver Management Software",
+        body: "Track on-time delivery rate, failed drop rate, and hours per courier. Identify your top performers and manage underperformance with data.",
       },
       {
-        title: "Vehicle Utilization — stop paying for idle cars",
-        body: "See which vehicles are sitting idle, which need maintenance, and which generate the most profit per kilometre. Make smarter asset decisions with real Fleet Management Software data — not guesswork.",
+        title: "Last Mile Fleet Software",
+        body: "Monitor vehicle utilization across your entire delivery fleet. Reduce dead mileage and make smarter dispatch decisions per vehicle.",
       }
     ]
   } : {
-    eyebrow: "Mietwagenunternehmen Verwaltung",
-    headline: "Sehen Sie, was Sie Geld kostet. Beheben Sie es sofort.",
-    subheadline: "Fahrly bietet Dispatchern, Betriebsleitern und Inhabern eine zentrale Ansicht aller Fahrten, Fahrer und Fahrzeuge – in Echtzeit aktualisiert.",
+    eyebrow: "Last Mile Delivery Software für Lieferflotten-Betreiber",
+    headline: "Sehen Sie, was Sie Marge kostet. Beheben Sie es sofort.",
+    subheadline: "Fahrly bietet Lieferflotten-Inhabern und Disponenten eine zentrale Ansicht jeder Route, jedes Kuriers und jedes Fahrzeugs – in Echtzeit aktualisiert.",
     features: [
       {
-        title: "Mietwagen Software & Profitabilität",
-        body: "Hören Sie auf zu raten, welche Fahrten Gewinn bringen. Fahrly berechnet den Gewinn pro Fahrt unter Berücksichtigung von Fahrerlöhnen, Überstunden, Kraftstoff und Fahrzeugkosten. Sehen Sie Ihre Top- und Flop-Fahrten auf einen Blick.",
+        title: "Routen-Profitabilität",
+        body: "Sehen Sie die Marge pro Fahrer, pro Lieferzone und pro Route in Echtzeit. Wissen Sie, welche Touren Gewinn bringen, bevor Sie sie disponieren.",
       },
       {
-        title: "Überstunden-Prognose — vor Schichtende",
-        body: "Wissen Sie, welche Fahrer ihre vertraglichen Stunden überschreiten, bevor es passiert. Fahrly alarmiert Sie mitten in der Fahrt, damit Dispatcher eingreifen können: Aufträge neu zuweisen oder den Plan anpassen.",
+        title: "Liefer-Routenmanagement Software",
+        body: "Live-Stopp-Tracking, automatisierte Routensequenzierung und Echtzeit-Fahrerstandorte. Ersetzen Sie WhatsApp-Threads durch einen zentralen Screen.",
       },
       {
-        title: "Integrierte Fahrerverwaltung Software",
-        body: "Verfolgen Sie Verdienst pro Stunde, Pünktlichkeit und Überstundenhäufigkeit pro Fahrer. Erkennen Sie Top-Performer, bevor sie gehen – und Risikofahrer, bevor sie zum Problem werden.",
+        title: "Fahrerverwaltungs-Software",
+        body: "Verfolgen Sie Pünktlichkeitsraten, Zustellungsabbrüche und Kurier-Stunden. Identifizieren Sie Top-Performer und steuern Sie Unterperformance datenbasiert.",
       },
       {
-        title: "Fuhrpark Software & Auslastung",
-        body: "Sehen Sie, welche Fahrzeuge unterausgelastet sind, welche Wartung benötigen und welche den meisten Gewinn pro Kilometer erzielen. Treffen Sie Entscheidungen auf Basis echter Daten zur Mietwagenunternehmen Verwaltung.",
+        title: "Last Mile Flotten-Software",
+        body: "Überwachen Sie die Fahrzeugauslastung Ihrer gesamten Lieferflotte. Reduzieren Sie Leerlaufkilometer und treffen Sie smartere Dispositionsentscheidungen.",
       }
     ]
   };
@@ -226,7 +226,7 @@ function DriverPerformanceMockup({ locale }: { locale: string }) {
             </div>
             <div>
               <p className="text-sm font-bold text-gray-900 dark:text-white">{d.name}</p>
-              <p className="text-[10px] text-gray-500">{d.rate}/hr • {d.routes} {isEn ? "runs" : "Fahrten"}</p>
+              <p className="text-[10px] text-gray-500">{d.rate}/hr • {d.routes} {isEn ? "routes" : "Routen"}</p>
             </div>
           </div>
           {d.badge && (

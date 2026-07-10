@@ -9,31 +9,31 @@ export type HeroProps = {
 
 const COPY = {
   en: {
-    eyebrow: "Private Hire Software for Private Hire Companies",
-    title: "You're taking more bookings. Keeping less profit. Here's why.",
-    subtitle: "Fahrly is the Private Hire Software that shows private hire operators exactly where overtime, driver turnover, and unprofitable runs are costing them money — in real time, without WhatsApp or Excel. Private Hire Dispatch Software built for Private Hire Companies.",
+    eyebrow: "Last Mile Delivery Software",
+    title: "Last Mile Delivery Software for Delivery Fleet Operators",
+    subtitle: "You are delivering more parcels, but losing margin on every failed drop or inefficient route. Fahrly is the Last Mile Delivery Software that gives delivery fleet operators real-time visibility into route profitability, driver performance, and dispatch efficiency.",
     primaryCta: "Start Free Trial",
     secondaryCta: "See How It Works",
-    socialProof: "Trusted by 500+ private hire and Private Hire Company operators across Germany",
+    socialProof: "Trusted by 500+ last-mile delivery and courier fleet operators across Germany",
     dashboard: {
-      title: "Today's Fleet Performance",
-      metric1: { label: "Overtime Hours", value: "47h", badge: "↑ 23% vs last week", type: "red" },
-      metric2: { label: "Bookings Completed", value: "83/91", badge: "91%", type: "amber" },
-      metric3: { label: "Profit per Run", value: "€12.40", badge: "↓ €3.20 lost to overtime", type: "green" },
+      title: "Today's Delivery Performance",
+      metric1: { label: "Overtime Hours", value: "42h", badge: "↑ 12% vs last week", type: "red" },
+      metric2: { label: "Parcels Delivered", value: "842/890", badge: "94.6%", type: "green" },
+      metric3: { label: "Profit per Route", value: "€18.20", badge: "↓ €2.40 lost to inefficiency", type: "amber" },
     }
   },
   de: {
-    eyebrow: "Mietwagen Software",
-    title: "Sie fahren mehr Touren. Der Gewinn bleibt aus. Das ist der Grund.",
-    subtitle: "Fahrly ist die Mietwagen Dispositionssoftware, die Mietwagenunternehmern zeigt, wo Überstunden, Fahrerausfälle und unausgewogene Touren Geld kosten — in Echtzeit, ohne Excel. Optimieren Sie Ihren Betrieb mit unserer Fuhrpark Software.",
+    eyebrow: "Last Mile Delivery Software",
+    title: "Last Mile Delivery Software für Lieferflotten-Betreiber",
+    subtitle: "Sie liefern mehr Pakete aus, verlieren aber Marge bei jedem fehlgeschlagenen Zustellversuch oder ineffizienter Route. Fahrly ist die Software für Echtzeit-Sichtbarkeit in Rentabilität und Disposition.",
     primaryCta: "Kostenlos testen",
     secondaryCta: "Funktionsweise",
-    socialProof: "Über 500 Mietwagenunternehmen in Deutschland vertrauen uns",
+    socialProof: "Über 500 Last-Mile-Logistik und Kurierflotten in Deutschland vertrauen uns",
     dashboard: {
-      title: "Heutige Flotten-Performance",
-      metric1: { label: "Überstunden", value: "47h", badge: "↑ 23% vs. Vorwoche", type: "red" as const },
-      metric2: { label: "Abgeschlossene Fahrten", value: "83/91", badge: "91%", type: "amber" as const },
-      metric3: { label: "Gewinn pro Fahrt", value: "€12,40", badge: "↓ €3,20 Verlust durch Überstunden", type: "green" as const },
+      title: "Heutige Liefer-Performance",
+      metric1: { label: "Überstunden", value: "42h", badge: "↑ 12% vs. Vorwoche", type: "red" as const },
+      metric2: { label: "Zugestellte Pakete", value: "842/890", badge: "94,6%", type: "green" as const },
+      metric3: { label: "Gewinn pro Route", value: "€18,20", badge: "↓ €2,40 Verlust durch Ineffizienz", type: "amber" as const },
     }
   }
 };

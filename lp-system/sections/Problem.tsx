@@ -4,57 +4,57 @@ import React from 'react';
 
 export function Problem({ locale = 'en' }: { locale?: 'en' | 'de' }) {
   const content = locale === 'en' ? {
-    eyebrow: "The Real Cost of Running Blind",
-    title: "Most Private Hire Company owners don't know which runs are actually profitable. Until it's too late.",
-    subtitle: "WhatsApp group chats and Excel sheets weren't built for Private Hire Companies with 20+ drivers. Every booking without visibility is profit you'll never recover.",
+    eyebrow: "The Real Cost of Delivery Inefficiency",
+    title: "Most last-mile delivery fleet operators don't know which routes are actually profitable. Until it's too late.",
+    subtitle: "WhatsApp group chats and Excel sheets weren't built for delivery fleets with 20+ couriers. Every drop without visibility is margin you'll never recover.",
     cards: [
       {
         icon: <ClockIcon />,
-        title: "Overtime is eating your margins",
-        body: "Your drivers are regularly running late on long transfers and airport runs. You don't see the overtime until payroll — by then, the damage is done.",
-        stat: "Avg €8,400/month in hidden overtime costs"
+        title: "Failed deliveries are killing your route profitability.",
+        body: "Unplanned re-deliveries and missed drops eat margins route by route with no visibility into where the losses happen.",
+        stat: "Avg €4.20 lost per failed delivery attempt"
       },
       {
         icon: <RunIcon />,
-        title: "Run allocations are guesswork",
-        body: "Some drivers take 6 bookings. Others take 12. Without allocation data, you're dispatching on gut feel and whoever answers WhatsApp first.",
-        stat: "31% of runs are imbalanced on any given day"
+        title: "Delivery Route Management is still manual.",
+        body: "Your dispatchers are juggling stops on spreadsheets and WhatsApp. Every inefficient route costs you time, fuel, and driver hours.",
+        stat: "22% extra fuel cost from unoptimized routing"
       },
       {
         icon: <PersonIcon />,
-        title: "Your best drivers keep leaving",
-        body: "Driver turnover costs €3,000–€6,000 per replacement in a Private Hire Company. Without performance data, you never see who's at risk until they hand in their keys.",
-        stat: "Private hire driver turnover: 60–80% annually"
+        title: "Driver turnover is disrupting your delivery SLAs.",
+        body: "When your best couriers leave, institutional knowledge walks out with them — and your on-time delivery rates drop.",
+        stat: "85% higher churn rates in delivery vs logistics avg"
       }
     ],
-    bottom: "There is a better way to run your Private Hire Company.",
+    bottom: "There is a better way to run your delivery fleet.",
     cta: "See How Fahrly Works ↓"
   } : {
-    eyebrow: "Die wahren Kosten von unübersichtlichen Operationen",
-    title: "Die meisten Mietwagenunternehmen wissen nicht, welche Fahrten wirklich profitabel sind. Bis es zu spät ist.",
-    subtitle: "WhatsApp-Gruppenchats und Excel-Tabellen wurden nicht für Mietwagenunternehmen mit 20+ Fahrern gebaut. Jede Buchung ohne Sichtbarkeit ist Gewinn, den Sie nie zurückerhalten.",
+    eyebrow: "Die wahren Kosten ineffizienter Lieferungen",
+    title: "Die meisten Last-Mile-Flottenbetreiber wissen nicht, welche Routen wirklich profitabel sind. Bis es zu spät ist.",
+    subtitle: "WhatsApp-Gruppen und Excel-Tabellen sind nicht für Lieferflotten mit 20+ Kurieren gemacht. Jeder Stopp ohne Sichtbarkeit kostet Marge.",
     cards: [
       {
         icon: <ClockIcon />,
-        title: "Überstunden fressen Ihre Margen auf",
-        body: "Ihre Fahrer kommen regelmäßig bei langen Transfers und Fahrten zum Flughafen zu spät. Sie sehen die Überstunden erst bei der Lohnabrechnung – dann ist der Schaden bereits angerichtet.",
-        stat: "Durchschn. 8.400 €/Monat versteckte Überstundenkosten"
+        title: "Fehlgeschlagene Zustellungen ruinieren die Profitabilität.",
+        body: "Ungeplante Zweitzustellungen und verpasste Abgaben fressen die Marge pro Route ohne Sichtbarkeit über die Verlustquellen.",
+        stat: "Durchschn. 4,20 € Verlust pro fehlgeschlagenem Zustellversuch"
       },
       {
         icon: <RunIcon />,
-        title: "Fahrtenzuteilung ist reine Schätzung",
-        body: "Einige Fahrer nehmen 6 Buchungen an. Andere nehmen 12. Ohne Zuteilungsdaten disponieren Sie nach Bauchgefühl und danach, wer zuerst auf WhatsApp antwortet.",
-        stat: "31 % der Fahrten sind an jedem Tag unausgewogen"
+        title: "Routenmanagement erfolgt immer noch manuell.",
+        body: "Ihre Disponenten jonglieren Stopps in Tabellen und WhatsApp. Jede ineffiziente Route kostet Zeit, Kraftstoff und Fahrerlaufzeit.",
+        stat: "22 % Mehrkosten für Kraftstoff durch ineffiziente Routen"
       },
       {
         icon: <PersonIcon />,
-        title: "Ihre besten Fahrer kündigen",
-        body: "Fahrerfluktuation kostet 3.000–6.000 € pro Ersatz in einem Mietwagenunternehmen. Ohne Performance-Daten sehen Sie nie, wer kündigen möchte, bis er seine Schlüssel abgibt.",
-        stat: "Private hire Fahrerfluktuation: 60–80 % jährlich"
+        title: "Fahrerwechsel gefährden Ihre Liefer-SLAs.",
+        body: "Wenn Ihre besten Kuriere gehen, verlässt wertvolles Wissen das Unternehmen – und Ihre Pünktlichkeitsraten sinken.",
+        stat: "85 % höhere Fluktuationsrate bei Lieferkurieren"
       }
     ],
-    bottom: "Es gibt einen besseren Weg, Ihr Mietwagenunternehmen zu führen.",
-    cta: "Wird Fahrly funktioniert ↓"
+    bottom: "Es gibt einen besseren Weg, Ihre Lieferflotte zu führen.",
+    cta: "Wie Fahrly funktioniert ↓"
   };
 
   return (

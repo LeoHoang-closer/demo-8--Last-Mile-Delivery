@@ -18,26 +18,22 @@ type Props = {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
+  const copy = loadPageCopy(locale, FIXED_LP_ID);
   
-  const isEn = locale === 'en';
-  const title = isEn 
-    ? "Fahrly – Private Hire Software & Dispatch Tools" 
-    : "Fahrly – Private Hire Software & Mietwagen Dispositionssoftware";
+  if (!copy || !copy.seo) {
+    return {
+      title: "Fahrly – Last Mile Delivery Software",
+    };
+  }
+
+  const { title, description, keywords, ogLocale } = copy.seo;
   
-  const description = isEn 
-    ? "Fahrly gives private hire and transport company owners real-time visibility into booking profitability, overtime costs, and driver performance. Replace WhatsApp and Excel with one Private Hire Software dashboard." 
-    : "Fahrly gives private hire and Mietwagenunternehmen owners real-time visibility into booking profitability, overtime costs, and driver performance. Replace WhatsApp and Excel with one Mietwagen Software dashboard.";
-
-  const keywords = isEn 
-    ? "Private Hire Software, Dispatch Software, Fleet Management Software, Driver Management Software, Minicab Fleet Management, private hire dispatch software" 
-    : "Private Hire Software, Mietwagen Software, Dispatch Software, Fleet Management Software, Driver Management Software, Mietwagen Dispositionssoftware, Minicab Fleet Management, private hire dispatch software, Mietwagenunternehmen Verwaltung";
-
   return {
     title,
     description,
     keywords,
     alternates: {
-      canonical: `https://fahrly.de/${locale}/mietwagen`,
+      canonical: `https://fahrly.de/${locale}`,
     },
     robots: {
       index: true,
@@ -47,8 +43,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title,
       description,
       type: 'website',
-      url: `https://fahrly.de/${locale}/mietwagen`,
-      locale: isEn ? 'en_GB' : 'de_DE',
+      url: `https://fahrly.de/${locale}`,
+      locale: ogLocale,
       siteName: 'Fahrly',
     },
     twitter: {
@@ -61,7 +57,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function LocalePage({ params }: Props) {
   const { locale } = await params;
-  const isEn = locale === 'en';
   const copy = loadPageCopy(locale, FIXED_LP_ID);
   
   if (!copy) {
@@ -79,12 +74,8 @@ export default async function LocalePage({ params }: Props) {
       "price": "50.00",
       "priceCurrency": "EUR"
     },
-    "description": isEn 
-      ? "Fahrly is Private Hire Software and Dispatching Tools that give private hire companies real-time visibility into booking profitability, driver performance, and overtime costs." 
-      : "Fahrly is Private Hire Software and Mietwagen Dispositionssoftware that gives Mietwagenunternehmen real-time visibility into booking profitability, driver performance, and overtime costs.",
-    "keywords": isEn 
-      ? "Private Hire Software, Dispatch Software, Fleet Management" 
-      : "Private Hire Software, Mietwagen Software, Dispatch Software, Mietwagen Dispositionssoftware"
+    "description": "Fahrly is the Last Mile Delivery Software that gives delivery fleet operators real-time visibility into route profitability, driver performance, and dispatch efficiency. Replace WhatsApp and Excel with one Last Mile Fleet Software dashboard.",
+    "keywords": "Last Mile Delivery Software, Dispatch Software, Fleet Management Software, Driver Management Software, Last Mile Fleet Software, Delivery Route Management Software, Last Mile Logistik Software, Lieferflotte Software, Dispositionssoftware, Fahrerverwaltung Software"
   };
 
   // For static export, use default theme (theme switching will be handled client-side)

@@ -1,4 +1,3 @@
-import { loadPageCopy } from '../../../lp-system/locales';
 import { LOCALES } from '../../../lp-system/config/preferences';
 import Link from 'next/link';
 

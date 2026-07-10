@@ -7,7 +7,7 @@ export function Footer({ locale = 'en' }: { locale?: 'en' | 'de' }) {
   const isEn = locale === 'en';
   
   const content = isEn ? {
-    tagline: "Private Hire Software and Fleet Management Software for private hire operators and Private Hire Companies.",
+    tagline: "Last Mile Delivery Software and Fleet Management Software for courier and delivery fleet operators across Germany.",
     product: {
       title: "Product",
       links: [
@@ -33,10 +33,10 @@ export function Footer({ locale = 'en' }: { locale?: 'en' | 'de' }) {
     },
     bottom: {
       copy: "© 2026 Fahrly OÜ. All rights reserved.",
-      madeFor: "Made for Private Hire Companies in Germany"
+      madeFor: "Made for Delivery Fleets in Germany"
     }
   } : {
-    tagline: "Mietwagen Software und Fleet Management Software für Mietwagenunternehmer.",
+    tagline: "Last Mile Delivery Software und Fuhrpark-Management für Lieferflotten und Kurierdienste.",
     product: {
       title: "Produkt",
       links: [
@@ -62,23 +62,23 @@ export function Footer({ locale = 'en' }: { locale?: 'en' | 'de' }) {
     },
     bottom: {
       copy: "© 2026 Fahrly OÜ. Alle Rechte vorbehalten.",
-      madeFor: "Made for Mietwagenunternehmen in Germany"
+      madeFor: "Made for Lieferflotten in Germany"
     }
   };
-
+ 
   const internalLinks = isEn ? (
     <div className="text-[13px] text-gray-400 dark:text-gray-500 text-center pb-8">
       Fahrly also supports {' '}
-      <Link href="/en/amazon-dsp" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">Amazon DSP operators</Link>,{' '}
-      <Link href="/en/last-mile" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">last-mile delivery fleets</Link>,{' '}
-      and <Link href="/en/courier" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">courier services</Link>.
+      <Link href="/en/amazon-dsp" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">Amazon DSP Software</Link>,{' '}
+      <Link href="/en/courier" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">Courier Fleet Management</Link>,{' '}
+      and <Link href="/en/logistics" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">Last Mile Logistics</Link>.
     </div>
   ) : (
     <div className="text-[13px] text-gray-400 dark:text-gray-500 text-center pb-8">
       Fahrly unterstützt auch {' '}
-      <Link href="/de/amazon-dsp" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">Amazon DSP Betreiber</Link>,{' '}
-      <Link href="/de/last-mile" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">Last-Mile-Flotten</Link>,{' '}
-      und <Link href="/de/courier" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">Kurierdienste</Link>.
+      <Link href="/de/amazon-dsp" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">Amazon DSP Software</Link>,{' '}
+      <Link href="/de/courier" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">Kurierflotten-Management</Link>,{' '}
+      und <Link href="/de/logistics" className="hover:text-blue-500 underline decoration-gray-300 dark:decoration-gray-700 underline-offset-4 transition-colors">Last-Mile-Logistik</Link>.
     </div>
   );
 

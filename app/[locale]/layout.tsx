@@ -13,8 +13,8 @@ export function generateStaticParams() {
 const fontStack = "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji'";
 
 export const metadata: Metadata = {
-  title: "Fahrly",
-  description: "Private Hire Software & Dispatch Software",
+  title: "Fahrly – Last Mile Delivery Software & Dispatch Tools",
+  description: "Fahrly is the Last Mile Delivery Software that gives delivery fleet operators real-time visibility into route profitability, driver performance, and dispatch efficiency.",
 };
 
 export default async function LocaleLayout({

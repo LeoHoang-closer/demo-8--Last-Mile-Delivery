@@ -1,45 +1,55 @@
 {
   "example-lp": {
+    "seo": {
+      "title": "Fahrly – Last Mile Delivery Software & Dispatch Tools",
+      "description": "Fahrly is the Last Mile Delivery Software that gives delivery fleet operators real-time visibility into route profitability, driver performance, and dispatch efficiency. Replace WhatsApp and Excel with one Last Mile Fleet Software dashboard.",
+      "keywords": "Last Mile Delivery Software, Dispatch Software, Fleet Management Software, Driver Management Software, Last Mile Fleet Software, Delivery Route Management Software, Last Mile Logistik Software, Lieferflotte Software, Dispositionssoftware, Fahrerverwaltung Software",
+      "ogLocale": "en_GB"
+    },
     "hero": {
-      "eyebrow": "Private Hire Software",
-      "title": "The Command Center for Your Entire Private Hire Fleet",
-      "subtitle": "Maximize vehicle utilization, streamline driver payouts, and slash operational overhead. Fahrly is the leading Private Hire Software giving fleet owners the real-time visibility and automated tools needed for Minicab Fleet Management.",
-      "primaryCtaLabel": "Get Started",
-      "secondaryCtaLabel": "Book a Demo"
+      "eyebrow": "Last Mile Delivery Software",
+      "title": "Last Mile Delivery Software for Delivery Fleet Operators",
+      "subtitle": "You are delivering more parcels, but losing margin on every failed drop or inefficient route. Fahrly is the Last Mile Delivery Software that gives delivery fleet operators real-time visibility into route profitability, driver performance, and dispatch efficiency.",
+      "primaryCtaLabel": "Start Free Trial",
+      "secondaryCtaLabel": "See How It Works"
     },
     "valueProps": {
-      "heading": "Why managing a private hire fleet feels like a losing battle right now",
-      "subtitle": "Traditional Fleet Management Software wasn't built for the rapid, on-demand nature of modern private hire networks.",
+      "heading": "Why managing a delivery fleet feels like a losing battle right now",
+      "subtitle": "Traditional Fleet Management Software wasn't built for the high-volume, rapid nature of last-mile delivery networks.",
       "items": [
         {
-          "title": "Where are my drivers and why is revenue dipping?",
-          "body": "You are constantly shifting between multiple apps and spreadsheets just to track basic metrics. Without Private Hire Dispatch Software, unassigned vehicles sit idle, costing you money every minute."
+          "title": "Failed deliveries are killing your route profitability.",
+          "body": "Unplanned re-deliveries and missed drops eat margins route by route with no visibility into where the losses happen."
         },
         {
-          "title": "The manual payout nightmare",
-          "body": "Calculating complex commission splits, fuel deductions, and performance bonuses manually drains hours of leadership time every week—and a single data entry error kills driver trust."
+          "title": "Delivery Route Management is still manual.",
+          "body": "Your dispatchers are juggling stops on spreadsheets and WhatsApp. Every inefficient route costs you time, fuel, and driver hours."
         },
         {
-          "title": "Reactive, expensive maintenance",
-          "body": "Relying on drivers to self-report vehicle issues means you only find out a car is broken after it breaks down on a shift. Unexpected repairs crush your weekly utilization targets."
+          "title": "Driver turnover is disrupting your delivery SLAs.",
+          "body": "When your best couriers leave, institutional knowledge walks out with them — and your on-time delivery rates drop."
         }
       ]
     },
     "features": {
-      "heading": "Three steps to absolute fleet control",
-      "subtitle": "Three steps from problem to solved with our Dispatch Software.",
+      "heading": "Absolute control over your delivery operations",
+      "subtitle": "Stop guessing. Start delivering with data-backed decisions.",
       "items": [
         {
-          "title": "Plug into your existing platforms",
-          "body": "Seamlessly connect Fahrly with your booking systems via native APIs. Import your vehicle roster and driver profiles into our Driver Management Software in under ten minutes."
+          "title": "Route Profitability",
+          "body": "See margin per driver, per delivery zone, and per route in real time. Know which runs make money and which ones don't before you dispatch."
         },
         {
-          "title": "Automate dispatch and driver workflows",
-          "body": "Let Fahrly track live vehicle locations, automate shift handovers, and calculate localized dynamic performance bonuses instantly without manual oversight."
+          "title": "Delivery Route Management Software",
+          "body": "Live stop tracking, automated route sequencing, and real-time driver location. Replace your dispatcher's WhatsApp thread with one screen."
         },
         {
-          "title": "Watch your profit margins expand",
-          "body": "Minimize vehicle downtime using predictive maintenance alerts, retain your best drivers with fast, accurate payouts, and make data-backed scaling decisions."
+          "title": "Driver Management Software",
+          "body": "Track on-time delivery rate, failed drop rate, and hours per courier. Identify your top performers and manage underperformance with data."
+        },
+        {
+          "title": "Last Mile Fleet Software",
+          "body": "Monitor vehicle utilization across your entire delivery fleet. Reduce dead mileage and make smarter dispatch decisions per vehicle."
         }
       ]
     },
@@ -53,7 +63,7 @@
           "subtitle": "Team • monthly billing",
           "description": "See what comes in",
           "features": [
-            "Trip planning",
+            "Route planning",
             "Driver Management Software",
             "Email support within 24 hours"
           ],
@@ -69,7 +79,7 @@
           "features": [
             "Everything in Core",
             "Dispatch Software live view",
-            "Payroll calculator",
+            "Courier payout engine",
             "E-signature"
           ],
           "ctaLabel": "Start Operations"
@@ -81,9 +91,9 @@
           "description": "See where money is being lost",
           "features": [
             "Everything in Operations",
-            "Minicab Fleet Management",
+            "Last Mile Fleet Software",
             "Compliance",
-            "Driver's licence checks"
+            "Vehicle maintenance checks"
           ],
           "ctaLabel": "Book a call"
         }
@@ -94,12 +104,12 @@
       "subtitle": "Everything you need to know before you decide.",
       "items": [
         {
-          "question": "Can I integrate my existing Private Hire Dispatch Software?",
-          "answer": "Yes, Fahrly works alongside your current setup. We integrate directly with various booking platforms to aggregate your operations, tracking data, and earnings into a single consolidated hub built strictly for the business owner."
+          "question": "Can I integrate my existing delivery management system?",
+          "answer": "Yes, Fahrly works alongside your current setup. We integrate directly with various delivery platforms to aggregate your operations, tracking data, and earnings into a single consolidated hub built strictly for the business owner."
         },
         {
           "question": "How exactly does the automated payout engine work?",
-          "answer": "You set the parameters—such as base rental fees, fuel splits, or commission percentages. Fahrly automatically processes the incoming trip data, runs calculations per driver, and generates ready-to-pay transaction invoices with zero manual math required."
+          "answer": "You set the parameters—such as base hourly rates, fuel splits, or drop-based bonuses. Fahrly automatically processes the incoming route data, runs calculations per courier, and generates ready-to-pay transaction invoices with zero manual math required."
         },
         {
           "question": "Is there a long-term contract requirement?",
@@ -108,7 +118,7 @@
       ]
     },
     "mockDashboard": {
-      "user": "User Name",
+      "user": "Dispatcher",
       "navItems": [
         { "label": "Dashboard", "active": true },
         { "label": "FahrlyGO" },
@@ -125,37 +135,37 @@
         "v1.0.0"
       ],
       "pageTitle": "Dashboard",
-      "mapTitle": "Live fleet map",
+      "mapTitle": "Live delivery map",
       "mapItems": [
-        { "initials": "IH", "name": "Ibrahim H.", "status": "On trip", "statusColor": "text-rose-500" },
+        { "initials": "IH", "name": "Ibrahim H.", "status": "On route", "statusColor": "text-rose-500" },
         { "initials": "HB", "name": "Houssem Ben Ali", "status": "Online", "statusColor": "text-emerald-500" },
         { "initials": "MY", "name": "Müzeyen Yildiz", "status": "En route", "statusColor": "text-amber-500" },
-        { "initials": "AA", "name": "Abdul Adem B.", "status": "On trip", "statusColor": "text-rose-500" }
+        { "initials": "AA", "name": "Abdul Adem B.", "status": "On route", "statusColor": "text-rose-500" }
       ],
       "metrics": [
         { "label": "TOTAL EARNINGS", "value": "1.633,63 €", "trend": "+0,0 %" },
-        { "label": "TOTAL TRIPS", "value": "104", "trend": "+0,0 %" },
-        { "label": "ACTIVE DRIVERS", "value": "17/24", "status": "Active", "statusColor": "text-emerald-600 dark:text-emerald-400" },
+        { "label": "TOTAL DROPS", "value": "104", "trend": "+0,0 %" },
+        { "label": "ACTIVE COURIERS", "value": "17/24", "status": "Active", "statusColor": "text-emerald-600 dark:text-emerald-400" },
         { "label": "UTILISATION", "value": "71 %", "subtext": "Fleet rating" }
       ],
       "topPerformer": {
         "driver": "Ibrahim Yakan",
         "value": "34,43 €",
-        "subtext": "5 Trips • 3,1 h"
+        "subtext": "5 Routes • 3,1 h"
       },
       "fleetStatus": [
         { "label": "Total Active", "value": "4" },
         { "label": "Online", "value": "1" },
         { "label": "En Route", "value": "0" },
-        { "label": "On Trip", "value": "3" }
+        { "label": "On Route", "value": "3" }
       ],
       "todaysPerformance": [
-        { "label": "Avg fare", "value": "15,71 €" },
+        { "label": "Avg per drop", "value": "15,71 €" },
         { "label": "Avg €/Hour", "value": "27,64 €" }
       ],
       "table": {
-        "title": "Active Driver Roster & Shift Status",
-        "columns": ["Driver Name", "Vehicle ID", "Current Shift Hours", "Real-Time Fare Revenue", "Status"],
+        "title": "Active Courier Roster & Shift Status",
+        "columns": ["Courier Name", "Vehicle ID", "Current Shift Hours", "Real-Time Revenue", "Status"],
         "rows": [
           ["Row 1 A", "Row 1 B", "Row 1 C", "00:00", "—"],
           ["Row 2 A", "Row 2 B", "Row 2 C", "00:00", "—"],
@@ -166,8 +176,8 @@
       }
     },
     "finalCta": {
-      "heading": "Ready to take control of your fleet?",
-      "subtitle": "Join the operators already scaling their revenue per mile with Fahrly.",
+      "heading": "Ready to take control of your delivery fleet?",
+      "subtitle": "Join the operators already scaling their route profitability with Fahrly.",
       "ctaLabel": "Get Started"
     }
   }

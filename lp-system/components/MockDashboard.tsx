@@ -98,16 +98,16 @@ export function MockDashboard(props: MockDashboardProps) {
   // English metric labels
   const enLabels = {
     'TOTAL EARNINGS': 'TOTAL EARNINGS',
-    'TOTAL TRIPS': 'TOTAL TRIPS',
-    'ACTIVE DRIVERS': 'ACTIVE DRIVERS',
+    'TOTAL DROPS': 'TOTAL DROPS',
+    'ACTIVE COURIERS': 'ACTIVE COURIERS',
     'UTILISATION': 'UTILISATION',
   };
 
   // German metric labels
   const deLabels = {
     'TOTAL EARNINGS': 'UMSATZ',
-    'TOTAL TRIPS': 'FAHRTEN',
-    'ACTIVE DRIVERS': 'FAHRER AKTIV',
+    'TOTAL DROPS': 'ZUSTELLUNGEN',
+    'ACTIVE COURIERS': 'KURIERE AKTIV',
     'UTILISATION': 'AUSLASTUNG',
   };
 
@@ -115,15 +115,15 @@ export function MockDashboard(props: MockDashboardProps) {
   const enQuickInsights = {
     title: 'Quick Insights',
     topPerformer: 'Top Performer',
-    trips: 'trip',
+    trips: 'routes',
     hours: 'h',
     fleetStatus: 'Fleet Status',
     totalActive: 'Total Active',
     online: 'Online',
     enRoute: 'En Route',
-    onTrip: 'On Trip',
+    onTrip: 'On Route',
     todaysPerformance: "Today's Performance",
-    avgFare: 'Avg fare',
+    avgFare: 'Avg per drop',
     avgPerHour: 'Avg €/Hour',
   };
 
@@ -131,15 +131,15 @@ export function MockDashboard(props: MockDashboardProps) {
   const deQuickInsights = {
     title: 'Schnelle Einblicke',
     topPerformer: 'Top-Performer',
-    trips: 'Fahrt',
+    trips: 'Routen',
     hours: 'h',
     fleetStatus: 'Flottenstatus',
     totalActive: 'Gesamt aktiv',
     online: 'Online',
     enRoute: 'Unterwegs',
-    onTrip: 'Auf Fahrt',
+    onTrip: 'Auf Route',
     todaysPerformance: 'Heutige Performance',
-    avgFare: 'Ø FAHRPREIS',
+    avgFare: 'Ø PRO STOPP',
     avgPerHour: 'Ø €/STUNDE',
   };
 

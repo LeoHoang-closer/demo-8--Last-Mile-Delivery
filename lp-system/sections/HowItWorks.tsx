@@ -9,55 +9,55 @@ export function HowItWorks({ locale = 'en', onTrialClick }: { locale?: 'en' | 'd
     steps: [
       {
         id: "01",
-        title: "Connect your booking and driver data",
-        body: "Link your booking system or import your existing driver and vehicle records. Fahrly pulls in your runs, driver schedules, and cost data automatically. No spreadsheet uploads required.",
+        title: "Connect your delivery and courier data",
+        body: "Link your delivery management system or import your existing courier and vehicle records. Fahrly pulls in your routes, courier schedules, and cost data automatically. No spreadsheet uploads required.",
         icon: <PlugIcon />
       },
       {
         id: "02",
         title: "Set your cost parameters",
-        body: "Enter driver hourly rates, fuel costs, vehicle lease rates, and overtime thresholds. Fahrly uses these to calculate true profit per run and per driver — not just gross booking revenue.",
+        body: "Enter courier hourly rates, fuel costs, vehicle lease rates, and overtime thresholds. Fahrly uses these to calculate true profit per route and per courier — not just gross delivery revenue.",
         icon: <SettingsIcon />
       },
       {
         id: "03",
         title: "See where money is being lost — today",
-        body: "Within hours of connecting, you'll see your first profitability breakdown. Real overtime costs. Underperforming trips. At-risk drivers. All in one dashboard.",
+        body: "Within hours of connecting, you'll see your first profitability breakdown. Real overtime costs. Underperforming routes. At-risk couriers. All in one dashboard.",
         icon: <ChartIcon />
       }
     ],
     quote: {
-      text: "Within the first week, I found out we were losing €620/month on airport runs alone because of untracked overtime. That's money I never would have found in Excel.",
-      author: "Private Hire Operator, London (14 vehicles, 22 drivers)"
+      text: "Within the first week, I found out we were losing €620/month on suburban routes alone because of inefficient sequencing. That's money I never would have found in Excel.",
+      author: "Delivery Fleet Operator, Berlin (18 vehicles, 25 couriers)"
     },
     ctaPrefix: "Start your free trial — no contract required",
     ctaLabel: "Start Free Trial"
   } : {
     eyebrow: "Einrichtung in unter 10 Minuten",
-    headline: "Drei Schritte vom Excel-Chaos zur operativen Klarheit",
+    headline: "Drei Schritte vom WhatsApp-Chaos zur operativen Klarheit",
     steps: [
       {
         id: "01",
-        title: "Fahrtdaten verknüpfen",
-        body: "Verbinden Sie Ihre Buchungsplattform per API. Fahrly importiert Ihre Fahrten, Fahrerdaten und Umsätze automatisch. Kein manueller Export, kein Excel-Upload.",
+        title: "Liefer- und Kurierdaten verknüpfen",
+        body: "Verbinden Sie Ihr Delivery Management System per API. Fahrly importiert Ihre Routen, Kurierdaten und Umsätze automatisch. Kein manueller Export, kein Excel-Upload.",
         icon: <PlugIcon />
       },
       {
         id: "02",
         title: "Kostenparameter festlegen",
-        body: "Geben Sie Fahrer-Stundenlöhne, Kraftstoffkosten, Leasingraten und Überstunden-Grenzwerte ein. Fahrly berechnet daraus die echte Profitabilität pro Fahrt.",
+        body: "Geben Sie Kurier-Stundenlöhne, Kraftstoffkosten, Leasingraten und Überstunden-Grenzwerte ein. Fahrly berechnet daraus die echte Profitabilität pro Route.",
         icon: <SettingsIcon />
       },
       {
         id: "03",
         title: "Verluste identifizieren — heute noch",
-        body: "Innerhalb weniger Stunden nach der Verknüpfung sehen Sie Ihre erste Profitabilitätsanalyse. Überstundenkosten. Defizitäre Fahrten. Alles in einem Dashboard.",
+        body: "Innerhalb weniger Stunden nach der Verknüpfung sehen Sie Ihre erste Profitabilitätsanalyse. Überstundenkosten. Defizitäre Routen. Alles in einem Dashboard.",
         icon: <ChartIcon />
       }
     ],
     quote: {
-      text: "In der ersten Woche fand ich heraus, dass wir allein bei einem Fahrzeug 620 €/Monat verloren haben. Das hätte ich in Excel nie gefunden.",
-      author: "Mietwagenunternehmer, Köln (12 Fahrzeuge, 18 Fahrer)"
+      text: "In der ersten Woche fand ich heraus, dass wir allein bei einer Route 620 €/Monat verloren haben. Das hätte ich in Excel nie gefunden.",
+      author: "Lieferflotten-Betreiber, Hamburg (14 Fahrzeuge, 22 Kuriere)"
     },
     ctaPrefix: "Starten Sie Ihren kostenlosen Test – kein Vertrag erforderlich",
     ctaLabel: "Kostenlos testen"

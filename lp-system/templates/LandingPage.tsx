@@ -39,27 +39,28 @@ export function LandingPageTemplate({
   void defaultHeroVariant;
   void lpConfig;
 
-  const [isTrialModalOpen, setIsTrialModalOpen] = useState(false);
-  const openTrial = () => setIsTrialModalOpen(true);
+  const [trialModal, setTrialModal] = useState({ isOpen: false, plan: '' });
+  const openTrial = (plan?: string) => setTrialModal({ isOpen: true, plan: plan || '' });
 
   return (
     <div className={`min-h-screen ${themeConfig.background} ${themeConfig.font}`}>
-      <Navbar locale={locale} onTrialClick={openTrial} />
+      <Navbar locale={locale} onTrialClick={() => openTrial()} />
       <main>
-        <Hero locale={locale} onTrialClick={openTrial} />
+        <Hero locale={locale} onTrialClick={() => openTrial('Hero CTA')} />
         <Problem locale={locale} />
         <Features locale={locale} />
-        <HowItWorks locale={locale} onTrialClick={openTrial} />
+        <HowItWorks locale={locale} onTrialClick={() => openTrial('How It Works')} />
         <Testimonials locale={locale} />
         <Pricing locale={locale} onTrialClick={openTrial} />
         <FAQ locale={locale} />
-        <FinalCTA locale={locale} onTrialClick={openTrial} />
+        <FinalCTA locale={locale} onTrialClick={() => openTrial('Final CTA')} />
       </main>
       <Footer locale={locale} />
       <TrialModal 
-        isOpen={isTrialModalOpen} 
-        onClose={() => setIsTrialModalOpen(false)} 
+        isOpen={trialModal.isOpen} 
+        onClose={() => setTrialModal({ ...trialModal, isOpen: false })} 
         locale={locale} 
+        selectedPlan={trialModal.plan}
       />
     </div>
   );

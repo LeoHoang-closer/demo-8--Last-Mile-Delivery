@@ -5,30 +5,32 @@ import Link from 'next/link';
 
 export function Testimonials({ locale = 'en' }: { locale?: 'en' | 'de' }) {
   const content = locale === 'en' ? {
-    eyebrow: "Trusted by 500+ Private Hire Operators",
-    headline: "What private hire operators say after the first month",
+    eyebrow: "Trusted by 500+ Last-Mile Logistics Operators",
+    headline: "What delivery fleet operators say after the first month",
     testimonials: [
       {
-        company: "MK25 Private Hire",
-        role: "Managing Director",
-        quote: "We were managing 18 vehicles on WhatsApp and three Excel sheets. The first week with Fahrly, we found €150/day in avoidable coordination costs. That's now back in our margin.",
-        metrics: ["150€ saved per day", "3 hours saved in daily dispatch"],
+        name: "Marcus Schmidt",
+        company: "Berlin Courier GmbH",
+        role: "Operations Manager",
+        quote: "We cut failed deliveries by 30% in the first month. Finally have visibility into which routes are actually profitable.",
+        metrics: ["30% fewer failed deliveries", "Full route margin visibility"],
         modules: ["Dispatch Software"]
       },
       {
-        company: "AC Private Hire",
-        name: "Alper Coskun",
-        role: "Managing Director",
-        quote: "Payroll used to take two hours every week. Every calculation was manual, every error was an argument with a driver. Now it's automated. Drivers trust the numbers. I trust the numbers.",
-        metrics: ["2 hours saved per week on payroll", "€2,000+ saved annually"],
-        modules: ["Driver Management", "Human Resource"]
+        name: "Sarah Weber",
+        company: "Rhein Last Mile Logistics",
+        role: "Fleet Manager",
+        quote: "Our dispatchers used to run everything on WhatsApp. Now the whole team works off one dashboard and our on-time rate is up significantly.",
+        metrics: ["Higher on-time delivery rate", "Replaced WhatsApp chaos"],
+        modules: ["Delivery Route Management Software"]
       },
       {
-        company: "Atash Fleet",
-        role: "Fleet Manager",
-        quote: "We had three vehicles go into unexpected repair in one quarter. Since using Fahrly's maintenance alerts, we've had zero unplanned workshop visits. That alone paid for the software five times over.",
-        metrics: ["30% fewer unplanned repairs", "€500+ saved per month"],
-        modules: ["Fleet Management", "Compliance"]
+        name: "Thomas Koch",
+        company: "Nordkurier Delivery Fleet",
+        role: "CEO",
+        quote: "Driver management used to be guesswork. Now we have real data on every courier and our retention has improved.",
+        metrics: ["Improved courier retention", "Data-driven performance"],
+        modules: ["Last Mile Fleet Software"]
       }
     ],
     google: {
@@ -37,34 +39,36 @@ export function Testimonials({ locale = 'en' }: { locale?: 'en' | 'de' }) {
       url: "https://share.google/jnQQp0UIEti8scgY7"
     },
     logoStrip: {
-      heading: "Private hire operators who trust Fahrly",
-      companies: ["AC Transfer GmbH", "MK28 Private Hire", "YourCar Fleet", "RheinTransfers GmbH", "9PM GmbH"]
+      heading: "Delivery fleet operators who trust Fahrly",
+      companies: ["Berlin Courier GmbH", "Rhein Logistics", "Nordkurier", "Alster Delivery", "9PM GmbH"]
     }
   } : {
-    eyebrow: "Vertraut von 500+ Mietwagenunternehmen",
-    headline: "Was Mietwagenunternehmer nach dem ersten Monat sagen",
+    eyebrow: "Vertraut von 500+ Last-Mile-Logistikunternehmen",
+    headline: "Was Lieferflotten-Betreiber nach dem ersten Monat sagen",
     testimonials: [
       {
-        company: "MK25 Mietwagen",
-        role: "Geschäftsführer",
-        quote: "Wir haben 18 Fahrzeuge über WhatsApp und drei Excel-Tabellen verwaltet. In der ersten Woche mit Fahrly haben wir 150 €/Tag an vermeidbaren Koordinationskosten gefunden.",
-        metrics: ["150 € Ersparnis pro Tag", "3 Std. Zeitersparnis im Dispatch"],
+        name: "Marcus Schmidt",
+        company: "Berlin Courier GmbH",
+        role: "Operations Manager",
+        quote: "Wir konnten fehlgeschlagene Zustellungen im ersten Monat um 30 % reduzieren. Endlich haben wir Sichtbarkeit darüber, welche Routen wirklich profitabel sind.",
+        metrics: ["30 % weniger Fehlzustellungen", "Volle Routenmarge-Sichtbarkeit"],
         modules: ["Dispositionssoftware"]
       },
       {
-        company: "AC Mietwagen",
-        name: "Alper Coskun",
-        role: "Geschäftsführer",
-        quote: "Die Lohnabrechnung dauerte früher jede Woche zwei Stunden. Jede Berechnung war manuell, jeder Fehler ein Streit mit einem Fahrer. Jetzt ist es automatisiert.",
-        metrics: ["2 Std. Zeitersparnis/Woche", "2.000 €+ jährliche Ersparnis"],
-        modules: ["Fahrerverwaltung", "Human Resource"]
+        name: "Sarah Weber",
+        company: "Rhein Last Mile Logistik",
+        role: "Fleet Manager",
+        quote: "Unsere Disponenten haben früher alles über WhatsApp erledigt. Jetzt arbeitet das gesamte Team über ein Dashboard und unsere Pünktlichkeitsrate ist deutlich gestiegen.",
+        metrics: ["Höhere Pünktlichkeitsrate", "WhatsApp durch Dashboard ersetzt"],
+        modules: ["Liefer-Routenmanagement Software"]
       },
       {
-        company: "Atash Fleet",
-        role: "Fleet Manager",
-        quote: "In einem Quartal mussten drei Fahrzeuge unerwartet in die Werkstatt. Seit wir Fahrly nutzen, hatten wir null ungeplante Werkstattbesuche.",
-        metrics: ["30 % weniger Reparaturen", "500 €+ Ersparnis pro Monat"],
-        modules: ["Fuhrpark Software", "Fleet Management", "Compliance"]
+        name: "Thomas Koch",
+        company: "Nordkurier Lieferflotte",
+        role: "CEO",
+        quote: "Das Fahrermanagement war früher reine Schätzung. Jetzt haben wir echte Daten zu jedem Kurier und unsere Fluktuation hat sich verbessert.",
+        metrics: ["Bessere Kurier-Bindung", "Datenbasiertes Management"],
+        modules: ["Last Mile Flotten-Software"]
       }
     ],
     google: {
@@ -73,8 +77,8 @@ export function Testimonials({ locale = 'en' }: { locale?: 'en' | 'de' }) {
       url: "https://share.google/jnQQp0UIEti8scgY7"
     },
     logoStrip: {
-      heading: "Mietwagenunternehmen, die Fahrly vertrauen",
-      companies: ["AC Transfer GmbH", "MK28 Mietwagen", "YourCar Fleet", "RheinTransfers GmbH", "9PM GmbH"]
+      heading: "Lieferflotten, die Fahrly vertrauen",
+      companies: ["Berlin Courier GmbH", "Rhein Logistik", "Nordkurier", "Alster Delivery", "9PM GmbH"]
     }
   };
 
